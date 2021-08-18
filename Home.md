@@ -58,7 +58,8 @@ To install a small desktop run this command
 type `startx` to run xwindows. 
 
 Its slow to start (2 minutes) but once started it runs fairly quickly. 
-Mouse
+
+### Mouse
 the air mouse is like a touch pad above the three coloured buttons. wave you hand around in the space above the buttons and the cursor will move. Its like a joystick. The three coloured buttons are red for select, blue for menu and red for task switch (alt-tab also task switches)
 
 To maximise a window Alt-m (useful in default 640x480 mode)
