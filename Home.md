@@ -24,6 +24,11 @@ into the `/sdcard/Android/data/com.AnjinGames.VRLinuxG4AndroidHostTest/files/` f
 
 ie: `adb push kernel-vexpress /sdcard/Android/data/com.AnjinGames.VRLinuxG4AndroidHostTest/files/kernel-vexpress`
 
+## Start the Anjin Virtual Computer app
+
+look in the unknown sources section of the applications to launch the should be an app called VRLinuxG4AndroidHostTest or similar. Run the app now.
+you should see the Anjin Virtual PC sitting on a desk with a keyboard, after a second or so the computer should boot and lots of kernel lines will be displayed on the screen. 
+
 ## Logging in
 
 Wait for boot to finish (3-4 minutes)
