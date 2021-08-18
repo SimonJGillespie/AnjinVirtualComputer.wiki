@@ -43,7 +43,10 @@ inside the Anjin Virtual Computer in the shell- change /etc/resolvconf.conf wher
 ## Desktop
 To install a small desktop run these commands  
 `sudo apt install xorg wmaker`
-type `startx` to run xwindows. Its slow to start (2 minutes) but once started it runs fairly quickly. 
+
+type `startx` to run xwindows. 
+
+Its slow to start (2 minutes) but once started it runs fairly quickly. 
 Mouse
 the air mouse is like a touch pad above the three coloured buttons. wave you hand around in the space above the buttons and the cursor will move. Its like a joystick. The three coloured buttons are red for select, blue for menu and red for task switch (alt-tab also task switches)
 
