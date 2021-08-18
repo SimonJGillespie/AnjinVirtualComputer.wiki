@@ -1,10 +1,10 @@
-Anjin Virtual Computer
+# Anjin Virtual Computer
 
 18 Aug 2021
 
-Installation
+## Installation
 
-install the TestQemu.apk on the Quest using adb install
+install the AnjinVirtualComputer.apk on the Quest using adb install
 
 decompress the hda.img.zip file (creates hda.img)
 
@@ -17,7 +17,7 @@ hda.img
 https://github.com/vfdev-5/qemu-rpi2-vexpress
 (Hard disk image is Raspbianlite Stretch from the RPi website)
 
-Logging in
+## Logging in
 
 Wait for boot to finish (3-4 minutes)
 
@@ -26,12 +26,12 @@ then type the password raspberry
 
 after a few seconds you will get the shell prompt and be able to type commands.
 
-Further install issues:
+### Further install issues:
 
 Your DNS is may not be set correctly
 inside the Anjin Virtual Computer in the shell- change /etc/resolvconf.conf where there is a line #nameserver 127.0.0.1 to your external ISP nameserver (You may have to reboot afterwards)
 
-Desktop
+## Desktop
 type startx to run xwindows. Its slow to start (2 minutes) but once started it runs fairly quickly. 
 Mouse
 the air mouse is like a touch pad above the three coloured buttons. wave you hand around in the space above the buttons and the cursor will move. Its like a joystick. The three coloured buttons are red for select, blue for menu and red for task switch (alt-tab also task switches)
@@ -40,7 +40,7 @@ To maximise a window Alt-m (useful in default 640x480 mode)
 
 The menu has three main apps xterm a linux command shell, netsurf internet browser and viking a GPS mapping app. Select each app but moving the mouse cursor and pressing red select button.
 
-Higher resolutions (experimental feature)
+## Higher resolutions (experimental feature)
 
 use fbset -xres 1024 -yres 768 -depth 32 in the shell before running startx
 but there is a catch. The screen won't work correctly and you must type startx even if it looks bad :-). Then it will be fine.
