@@ -40,6 +40,9 @@ Well done! after a few seconds you will get the shell prompt and be able to type
 Your DNS is may not be set correctly
 inside the Anjin Virtual Computer in the shell- change /etc/resolvconf.conf where there is a line #nameserver 127.0.0.1 to your external ISP nameserver (You may have to reboot afterwards)
 
+Your keyboard is not setup correctly
+sudo raspiconfig then select option for then keyboard layout PC 104 (the keyboard layout is American/Mac) 
+
 ## Desktop
 To install a small desktop run this command  
 `sudo apt install xorg wmaker`
