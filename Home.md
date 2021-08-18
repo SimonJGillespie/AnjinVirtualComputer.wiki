@@ -14,9 +14,10 @@ download: https://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2
 unzip the file and rename the file to hda.img
 
 using adb push command push these files from the repo into the /sdcard/Android/data/com.AnjinGames.VRLinuxG4AndroidHostTest/files/ folder.
-kernel-vexpress
-vexpress.dtb
-hda.img
+
+`kernel-vexpress`
+`vexpress.dtb`
+`hda.img`
 
 ie: `adb push kernel-vexpress /sdcard/Android/data/com.AnjinGames.VRLinuxG4AndroidHostTest/files/kernel-vexpress`
 
