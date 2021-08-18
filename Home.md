@@ -13,7 +13,7 @@ install the AnjinVirtualComputer apk on the Quest:
 download: https://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2019-04-09/2019-04-08-raspbian-stretch-lite.zip
 unzip the file and rename the file to hda.img
 
-using adb push command push these files from the repo into the /sdcard/Android/data/com.AnjinGames.VRLinuxG4AndroidHostTest/files/ folder.
+using adb push command push these files from the repo into the `/sdcard/Android/data/com.AnjinGames.VRLinuxG4AndroidHostTest/files/` folder.
 
 `kernel-vexpress`
 `vexpress.dtb`
