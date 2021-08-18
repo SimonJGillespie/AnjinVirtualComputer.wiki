@@ -41,7 +41,7 @@ Your DNS is may not be set correctly
 inside the Anjin Virtual Computer in the shell- change /etc/resolvconf.conf where there is a line #nameserver 127.0.0.1 to your external ISP nameserver (You may have to reboot afterwards)
 
 ## Desktop
-To install a small desktop run these commands  
+To install a small desktop run this command  
 `sudo apt install xorg wmaker`
 
 type `startx` to run xwindows. 
