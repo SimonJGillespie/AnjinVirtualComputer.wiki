@@ -3,28 +3,35 @@
 18 Aug 2021
 
 ## Installation
+As this is an experimental release you will need to put your Quest into developer mode. See Quest website for how to do this.
 
-install the AnjinVirtualComputer.apk on the Quest using adb install
+install the AnjinVirtualComputer apk on the Quest:
+adb install AnjinVirtualComputer apk
 
-decompress the hda.img.zip file (creates hda.img)
+unzip the hda.img.zip file (creates hda.img)
+
+zip -d hda.img.zip (or whatever your OS does to unzip files)
 
 using adb push command push these files from the repo into the /sdcard/Android/data/com.AnjinGames.VRLinuxG4AndroidHostTest/files/ folder.
 kernel-vexpress
 vexpress.dtb
 hda.img
 
-(The kernel comes from here)
-https://github.com/vfdev-5/qemu-rpi2-vexpress
-(Hard disk image is Raspbianlite Stretch from the RPi website)
+ie: adb push kernel-vexpress /sdcard/Android/data/com.AnjinGames.VRLinuxG4AndroidHostTest/files/kernel-vexpress
+
+The kernel comes from here- https://github.com/vfdev-5/qemu-rpi2-vexpress
+The Hard disk image is Raspbianlite Stretch from the RPi website
 
 ## Logging in
 
 Wait for boot to finish (3-4 minutes)
 
-type username pi at the login prompt
-then type the password raspberry 
+You will use the hands keyboard for the shell. Make sure the space has good even lighting, not too dark and not too bright. If you are having problems resort to using a pointing finger for each hand. It may help just to use a single hand. Backspace can be used to erase any mistakes.
 
-after a few seconds you will get the shell prompt and be able to type commands.
+type username pi at the login prompt (then enter)
+then type the password raspberry  (then enter)
+
+Well done! after a few seconds you will get the shell prompt and be able to type commands.
 
 ### Further install issues:
 
