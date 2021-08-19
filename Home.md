@@ -49,7 +49,7 @@ Well done! after a few seconds you will get the shell prompt and be able to type
 
 ### Further install issues:
 
-**I can't install packages unable to fetch some archives error: Your DNS may not be set correctly:**
+**I can't install packages, unable to fetch some archives error: Your DNS may not be set correctly:**
 
 inside the Anjin Virtual Computer in the shell- change /etc/resolvconf.conf where there is a line #nameserver 127.0.0.1 to your external ISP nameserver (You may have to reboot afterwards)
 
