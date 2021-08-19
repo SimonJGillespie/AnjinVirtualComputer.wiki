@@ -53,6 +53,8 @@ Well done! after a few seconds you will get the shell prompt and be able to type
 
 inside the Anjin Virtual Computer in the shell- change /etc/resolvconf.conf where there is a line #nameserver 127.0.0.1 to your external ISP nameserver (You may have to reboot afterwards)
 
+You also should run sudo apt-get update. This may take a while if you have a slow connection.
+
 **The keyboard symbols are all wrong: Your keyboard is not setup correctly:**
 
 In the command shell type `sudo raspi-config` then select option for then keyboard layout Generic PC 104 (Not UK which is rpi default). Then select English(US) (Scroll down) then on the next screen scroll up to English US (its hidden you must keep scrolling up). Then default, then no compose key. 
