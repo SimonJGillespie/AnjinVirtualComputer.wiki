@@ -26,11 +26,11 @@ ie: `adb push kernel-vexpress /sdcard/Android/data/com.AnjinGames.VRLinuxG4Andro
 
 ## Start the Anjin Virtual Computer app
 
-look in the unknown sources section of the applications to launch the should be an app called VRLinuxG4AndroidHostTest or similar. 
+look in the unknown sources section of the oculus quest app menu, there should be an app called VRLinuxG4AndroidHostTest or similar. 
 
 Run the app now.
 
-you should see the Anjin Virtual PC sitting on a desk with a keyboard, after a second or so the computer should boot and lots of kernel lines will be displayed on the screen. 
+You should see the Anjin Virtual PC sitting on a desk with a keyboard with the Anjin Virtual Computer logo screen, after a second or so the computer should boot and lots of kernel lines will be displayed on the screen. 
 
 ## Logging in
 
@@ -45,10 +45,10 @@ Well done! after a few seconds you will get the shell prompt and be able to type
 
 ### Further install issues:
 
-Your DNS is may not be set correctly
+Your DNS may not be set correctly:
 inside the Anjin Virtual Computer in the shell- change /etc/resolvconf.conf where there is a line #nameserver 127.0.0.1 to your external ISP nameserver (You may have to reboot afterwards)
 
-Your keyboard is not setup correctly
+Your keyboard is not setup correctly:
 sudo raspiconfig then select option for then keyboard layout PC 104 (Not UK which is rpi default) you may also have to add the US locale but I dont think so. 
 
 ## Desktop
