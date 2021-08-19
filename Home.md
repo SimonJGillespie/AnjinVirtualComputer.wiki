@@ -87,6 +87,6 @@ but there is a catch. The screen won't work correctly and you must type startx e
 
 What else can I do?
 
-Lots... You can install most debian packages. apt install <packagename> is the command for this.
+Lots... You can install most debian packages. `sudo apt install <packagename>` is the command for this.
 
 Probably best if you look at the RaspberryPi or Debian documentation for other questions :-)
