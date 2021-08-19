@@ -63,7 +63,7 @@ In the command shell type `sudo raspi-config` then select option for then keyboa
 
 run vi sudo /etc/fstab move to the line PART... press i for insert and put in a #. press escape and then down arrow and press i to insert and press # again (if you have not remapped the keyboard press the \ key for a #.)
 
-## Desktop
+## Tested Desktop Configuration
 To install a small desktop run this command
 `sudo apt install xorg wmaker`
 
