@@ -32,7 +32,7 @@ Run the app now.
 
 You should see the Anjin Virtual PC sitting on a desk with a keyboard with the Anjin Virtual Computer logo screen, after a second or so the computer should boot and lots of kernel lines will be displayed on the screen. 
 
-### The Root account is locked message
+### The Root account is locked message (see below to fix this when you have logged in)
 
 press enter, the boot should continue to the login screen. 
 
