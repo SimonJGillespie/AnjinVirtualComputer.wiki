@@ -32,6 +32,10 @@ Run the app now.
 
 You should see the Anjin Virtual PC sitting on a desk with a keyboard with the Anjin Virtual Computer logo screen, after a second or so the computer should boot and lots of kernel lines will be displayed on the screen. 
 
+### The Root account is locked message
+
+press enter, the boot should continue to the login screen. 
+
 ## Logging in
 
 Wait for boot to finish (3-4 minutes)
@@ -48,11 +52,14 @@ Well done! after a few seconds you will get the shell prompt and be able to type
 Your DNS may not be set correctly:
 inside the Anjin Virtual Computer in the shell- change /etc/resolvconf.conf where there is a line #nameserver 127.0.0.1 to your external ISP nameserver (You may have to reboot afterwards)
 
-Your keyboard is not setup correctly:
-sudo raspiconfig then select option for then keyboard layout PC 104 (Not UK which is rpi default) you may also have to add the US locale but I dont think so. 
+Your keyboard is not setup correctly and the symbols are all wrong:
+sudo raspiconfig then select option for then keyboard layout Generic PC 104 (Not UK which is rpi default). Then select English(US) (Scroll down) then on the next screen scroll up to English US (its hidden you must keep scrolling up). Then default, then no compose key. 
+
+How do I remove the root account locked message ?:
+run vi sudo /etc/fstab move to the line PART... press i for insert and put in a #. press escape and then down arrow and press i to insert and press # again (if you have not remapped the keyboard press the \ key for a #.)
 
 ## Desktop
-To install a small desktop run this command  
+To install a small desktop run this command
 `sudo apt install xorg wmaker`
 
 type `startx` to run xwindows. 
