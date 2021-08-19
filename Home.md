@@ -1,4 +1,4 @@
-# Anjin Virtual Computer
+# Anjin Virtual Computer for Oculus Quest
 
 18 Aug 2021
 
