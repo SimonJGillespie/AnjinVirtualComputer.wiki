@@ -8,7 +8,7 @@ As this is an experimental release you will need to put your Quest into develope
 Checkout or download the files from github
 
 install the AnjinVirtualComputer apk on the Quest:
-`adb install AnjinVirtualComputer apk`
+`adb install AnjinVirtualComputer.apk`
 
 download: https://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2019-04-09/2019-04-08-raspbian-stretch-lite.zip
 unzip the file and rename the file to hda.img
