@@ -59,7 +59,7 @@ Well done! after a few seconds you will get the shell prompt and be able to type
 
 **I can't install packages, unable to fetch some archives error: Your DNS may not be set correctly:**
 
-inside the Anjin Virtual Computer in the shell- change /etc/resolvconf.conf where there is a line #nameserver 127.0.0.1 to your external ISP nameserver (You may have to reboot afterwards)
+inside the Anjin Virtual Computer in the shell- change /etc/resolvconf.conf where there is a line #nameserver 127.0.0.1. Change 127.0.0.1 to your external DNS IP and remove the # symbol in front of nameserver (You may have to reboot afterwards). For example - nameserver 8.8.8.8
 
 You also should run sudo apt-get update. This may take a while if you have a slow connection.
 
