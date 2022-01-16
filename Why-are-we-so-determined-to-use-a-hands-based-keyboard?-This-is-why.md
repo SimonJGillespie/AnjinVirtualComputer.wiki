@@ -4,7 +4,9 @@
 * Hands is improving all the time. 
 * I lose controllers
 
-Five Helpful Handy hints
+Six Helpful Handy hints
+* Charge your Quest battery to over 50%
+Quest tries so save battery when below 50% causing a drop in finger tracking performance
 * Keep your hands apart 
 Quest doesn't like dealing with hands close together
 * Remove the cable (Devs often leave it plugged in).
