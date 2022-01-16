@@ -1,6 +1,6 @@
 Tested based on Raspbian Stretch
 
-* Xwindows
+* Xwindows Desktop
 * Netsurf browser
 * Viking GPS
 * IBM 360/370 Emulation (Hercules)
