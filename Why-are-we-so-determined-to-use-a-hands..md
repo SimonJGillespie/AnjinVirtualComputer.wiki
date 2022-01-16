@@ -13,5 +13,7 @@ Quest thinks the cable is a finger
 Again imaginary fingers 
 * Don't stand in strong sunlight 
 Quest camera get saturated and hands are too bright
+* In Non optimal conditions use your index fingers
+Quest can more easily match a single finger and there is less chance of mistyping
 * Charge your Quest battery over 50%
 Quest starts to slow down to save battery life so performance drops
