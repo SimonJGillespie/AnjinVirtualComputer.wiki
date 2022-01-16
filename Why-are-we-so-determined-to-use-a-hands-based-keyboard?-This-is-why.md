@@ -5,7 +5,7 @@
 * Hands is improving all the time. 
 * I lose controllers
 
-5* Helpful Handy hints
+Five Helpful Handy hints
 * Keep your hands apart 
 Quest doesn't like dealing with hands close together
 * Remove the cable (Devs often leave it plugged in).
