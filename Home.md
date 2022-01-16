@@ -24,6 +24,10 @@ into the `/sdcard/Android/data/com.AnjinGames.VRLinuxG4AndroidHostTest/files/` f
 
 ie: `adb push kernel-vexpress /sdcard/Android/data/com.AnjinGames.VRLinuxG4AndroidHostTest/files/kernel-vexpress`
 
+adb push vexpress.dtb /sdcard/Android/data/com.AnjinGames.VRLinuxG4AndroidHostTest/files/vexpress.dtb
+adb push kernel-vexpress /sdcard/Android/data/com.AnjinGames.VRLinuxG4AndroidHostTest/files/kernel-vexpress
+adb push hda.img /sdcard/Android/data/com.AnjinGames.VRLinuxG4AndroidHostTest/files/hda.img
+
 ## Start the Anjin Virtual Computer app on the Oculus Quest
 
 Look in the unknown sources section of the oculus quest app menu, there should be an app called VRLinuxG4AndroidHostTest or similar. 
