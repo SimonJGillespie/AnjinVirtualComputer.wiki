@@ -26,7 +26,9 @@ ie: `adb push kernel-vexpress /sdcard/Android/data/com.AnjinGames.VRLinuxG4Andro
 
 `
 adb push vexpress.dtb /sdcard/Android/data/com.AnjinGames.VRLinuxG4AndroidHostTest/files/vexpress.dtb
+
 adb push kernel-vexpress /sdcard/Android/data/com.AnjinGames.VRLinuxG4AndroidHostTest/files/kernel-vexpress
+
 adb push hda.img /sdcard/Android/data/com.AnjinGames.VRLinuxG4AndroidHostTest/files/hda.img
 `
 
