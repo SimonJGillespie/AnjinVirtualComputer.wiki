@@ -1,5 +1,7 @@
 # Anjin Virtual Computer for Oculus Quest
 
+![Linux Desktop](https://pbs.twimg.com/media/E8LYQwSXEAII7to?format=jpg&name=small)
+
 18 Aug 2021
 
 ## Installation
