@@ -2,6 +2,8 @@
 
 ![Linux Desktop](https://pbs.twimg.com/media/E8LYQwSXEAII7to?format=jpg&name=small)
 
+Screenshot running Debian with a lightweight desktop
+
 18 Aug 2021
 
 ## Installation
