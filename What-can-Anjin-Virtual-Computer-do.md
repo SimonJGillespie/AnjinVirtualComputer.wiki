@@ -17,6 +17,8 @@ Tested based on Raspbian Stretch
 * Openssh
 * Gnu C/C++ compilers
 * Python
+
+https://pbs.twimg.com/media/FJteuQAXsAM6rSt?format=jpg&name=small
 * Verilator Verilog for FPGA simulation (which can run FemtoRV32 RiscV examples)
 
 Soon to be available release:
