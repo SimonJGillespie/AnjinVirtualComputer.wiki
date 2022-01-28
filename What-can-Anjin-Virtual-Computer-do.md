@@ -3,7 +3,7 @@ Tested based on Raspbian Stretch
 * Xwindows Desktop
 * Netsurf browser
 * Viking GPS
-https://pbs.twimg.com/media/E87yyK8XsAUSZcV?format=jpg&name=small
+![IBM360/370](https://pbs.twimg.com/media/E87yyK8XsAUSZcV?format=jpg&name=small)
 * IBM 360/370 Emulation (Hercules)
 * Atari ST Emulation (Hatari)
 * MacOS Emulation (Basilisk)
