@@ -1,8 +1,10 @@
 Tested based on Raspbian Stretch
 ![Linux Desktop](https://pbs.twimg.com/media/E8LYQwSXEAII7to?format=jpg&name=small)
+
 * Xwindows Desktop
 * Netsurf browser
 * Viking GPS
+
 ![IBM360/370](https://pbs.twimg.com/media/E87yyK8XsAUSZcV?format=jpg&name=small)
 * IBM 360/370 Emulation (Hercules)
 * Atari ST Emulation (Hatari)
