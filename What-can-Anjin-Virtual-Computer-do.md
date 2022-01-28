@@ -12,7 +12,7 @@ Tested based on Raspbian Stretch
 * SIMH: PDP-11 etc
 * ZX Spectrum
 
-![Doom](https://twitter.com/i/status/1423939689216610306)
+![Doom](https://pbs.twimg.com/media/E0taqlDUYAAuA7k?format=jpg&name=small)
 * Doom (Framebuffer version)
 * Openssh
 * Gnu C/C++ compilers
