@@ -15,6 +15,8 @@ Tested based on Raspbian Stretch
 ![Doom](https://pbs.twimg.com/media/E0taqlDUYAAuA7k?format=jpg&name=small)
 * Doom (Framebuffer version)
 * Openssh
+
+![3D](https://pbs.twimg.com/media/E8hugFrWUAcSRZM?format=jpg&name=small)
 * Gnu C/C++ compilers
 * Python
 
