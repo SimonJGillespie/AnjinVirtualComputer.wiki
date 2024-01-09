@@ -18,7 +18,7 @@ Stage 4: L33T : GPU acceleration
 * Download the libEGL_gf.so and libGLESv2_gf.so libs to your quest
 * Install backport versions of mesa egl and goes libs for testing in your desktop image
 * Setup the LD_PRELOAD to override the standard GPU libs
-* Run the label_image file as a test with -g 1 option to enable access
+* Run the label_image file as a test with -g 1 option to use the gpu delegate and run fast!
 
 ## Optional Accreditations-
 
