@@ -15,10 +15,10 @@ Stage 3: Advanced
 * Create a debian 10 disk image with a qemuvirt.conf file using the xrlinux version to boot arm64 
 
 Stage 4: L33T : GPU acceleration
-* Ask Simon for the shared libraries for GPU support
+* Download the libEGL_gf.so and libGLESv2_gf.so libs to your quest
 * Install backport versions of mesa egl and goes libs for testing in your desktop image
 * Setup the LD_PRELOAD to override the standard GPU libs
-* Roll out to Quest headset
+* Run the label_image file as a test with -g 1 option to enable access
 
 ## Optional Accreditations-
 
