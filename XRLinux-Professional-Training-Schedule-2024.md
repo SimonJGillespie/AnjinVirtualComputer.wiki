@@ -1,8 +1,8 @@
-Course work and stages for Professional Certification in XRLinux
+# Course work and stages for Professional Certification in XRLinux
 
 Post your screenshots to Twitter/X or Mastodon so I can verify stage completion.
 
-Installation-
+## Installation-
 
 Stage 1: Basic
 * Download the basic vrlinux version with the preinstalled embedded linux image and boot it on your device.
@@ -20,13 +20,13 @@ Stage 4: L33T : GPU acceleration
 * Setup the LD_PRELOAD to override the standard GPU libs
 * Roll out to Quest headset
 
-Optional Accreditations-
+## Optional Accreditations-
 
 Stage 3: Advanced - WindowsXP install
 * Install x86_64 version of XRLinux
 * Create a windowsXP disk image & install rom files
 
-Developer Mode
+## Developer Mode
 
 Stage 1: Build your own XRLinux
 * Download the Unity project and build it for the Quest then test using one of the images you build in the Installation stages
