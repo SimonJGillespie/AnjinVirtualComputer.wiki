@@ -5,6 +5,9 @@ Tested based on Raspbian Stretch
 * Netsurf browser
 * Viking GPS
 
+![WindowsXP](https://pbs.twimg.com/media/GDgZMlYWQAAYCMn?format=jpg&name=large)
+* Windows XP
+
 ![IBM360/370](https://pbs.twimg.com/media/E87yyK8XsAUSZcV?format=jpg&name=small)
 * IBM 360/370 Emulation (Hercules)
 * Atari ST Emulation (Hatari)
