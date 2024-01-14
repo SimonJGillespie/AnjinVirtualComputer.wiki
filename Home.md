@@ -124,5 +124,3 @@ Troubleshooting: It won't boot and crashes or has a blank screen.
 * leave some spaces at the end of the config file. There is a bug to do with the config line, I'm working on it ;-)
 
 Please send me a tweet if you need support. You can also log a ticket here but let me know on Twitter as I don't monitor this site.
-
-No trolling tho, please make a reasonable effort to install the software, its your ticket to not being taken as a bot or troll when contacting me. A screenshot is very good, a debug log golden.
