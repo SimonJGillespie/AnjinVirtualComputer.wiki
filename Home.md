@@ -112,6 +112,12 @@ https://computernewb.com/wiki/QEMU/Guests/Windows_XP
 
 APK install
 * You'll need to combine the split zip TestPassthroughx86. Use adb to install it. There is also a qemuwinxp.conf file. Please use it (its for booting on the Quest)
+* You should transfer your disk image into the files folder like above
+* You will also need to transfer the rom files from the qemu desktop version into the files folder.
+efi-e1000.rom  efi-rtl8139.rom  efi-virtio.rom 
+bios-256k.bin  kvmvapic.bin  vgabios-cirrus.bin  vgabios-stdvga.bin
+
+The rom files depend on the qemu display options/network drivers but thats what I have in my install.
 
 Troubleshooting: It won't boot and crashes or has a blank screen. 
 * use adb logcat | grep qemu to see any errors. Best to look at the start when you first run the app.
