@@ -21,8 +21,8 @@ In the next steps you will transfer the files to your Quest Headset and boot the
 * You should transfer your disk image into the files folder of the apk (/sdcard/Android/data/com.AnjinGames.PassthroughTestx86/files/)
 * You will also need to transfer the rom files from the simonsroms.zip into files folder of the apk
 
-efi-e1000.rom  efi-rtl8139.rom  efi-virtio.rom 
-bios-256k.bin  kvmvapic.bin  vgabios-cirrus.bin  vgabios-stdvga.bin
+`efi-e1000.rom  efi-rtl8139.rom  efi-virtio.rom `
+`bios-256k.bin  kvmvapic.bin  vgabios-cirrus.bin  vgabios-stdvga.bin`
 
 * Copy the qemuwinxp.conf file to the files folder of the apk.
 
