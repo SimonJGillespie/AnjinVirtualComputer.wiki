@@ -1,4 +1,3 @@
-## x86 Qemu experimental version
 
 Creating a bootable image of WindowsXP
 * I suggest you install a desktop version of qemu and go through the process of installing windowsxp to a qemu raw disk image file- img. Archive.org is a good place to look for some windowsxp files.
