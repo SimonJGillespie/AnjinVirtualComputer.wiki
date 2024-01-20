@@ -1,5 +1,3 @@
-# Experimental Quest Passthrough Version of AnjinVirtualComputer for XRLinux.
-
 You will need to have dev access turned on in the headset
 
 use zip to combine the two split files- Testpass.zip and Testpass.z01. Unzip to get the apk and use adb to install the APK.
