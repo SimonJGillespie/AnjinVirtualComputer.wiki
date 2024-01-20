@@ -1,7 +1,7 @@
 
 ## Creating a bootable image of WindowsXP
 
-* Install a desktop version of qemu (version 2.11/2.12 ideally)  [Qemu install page](https://www.qemu.org/download/#source)
+* Install a desktop version of qemu [Qemu install page](https://www.qemu.org/download/#source)
 
 * Get a windowxp install CDROM iso file. (Archive.org is a good place to look for some windowsxp install CD-ROM iso files)
 
