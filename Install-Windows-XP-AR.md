@@ -21,7 +21,11 @@ bios-256k.bin  kvmvapic.bin  vgabios-cirrus.bin  vgabios-stdvga.bin
 * Copy the qemuwinxp.conf file to the files folder of the apk.
 
 It has the following config:
-`qemu-system-x86_64 -localtime -cpu coreduo -m 512 -accel tcg -hda /sdcard/Android/data/com.AnjinGames.PassthroughTestx86/files/winxp.img -device cirrus-vga,vgamem_mb=8 -net nic,model=rtl8139 -net user`                                                                               
+`qemu-system-x86_64 -localtime -cpu coreduo -m 512 -accel tcg -hda /sdcard/Android/data/com.AnjinGames.PassthroughTestx86/files/winxp.img -device cirrus-vga,vgamem_mb=8 -net nic,model=rtl8139 -net user`         
+
+Run the app from inside the Quest :
+Library - Applications- set the first filter menu to Unknown sources 
+run PassthroughTestx86                                                                     
 
 Troubleshooting: It won't boot and crashes or has a blank screen. 
 * use adb logcat | grep qemu to see any errors. Best to look at the start when you first run the app.
