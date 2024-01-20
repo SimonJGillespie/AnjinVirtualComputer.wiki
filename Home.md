@@ -3,4 +3,16 @@
 
 Screenshot running Debian with a lightweight desktop
 
+Thanks for stopping by
+
+To get started with installing select the OS you want to install
+
+Raspbian (Easy, lots of hand holding)
+Windows XP 
+Debian 10 Arm64 Linux
+
+You can see what Anjin Virtual Computer can do here
+
+
+
 
