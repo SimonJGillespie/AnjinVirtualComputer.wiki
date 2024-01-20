@@ -1,8 +1,3 @@
-* Controller battery life is poor
-* Its your most natural interface SJ-the finger speech
-* Mobility and a common UX with physical objects
-* Hands is improving all the time. 
-* I lose controllers
 
 Seven Helpful Handy hints
 * Don't use in strong sunlight
