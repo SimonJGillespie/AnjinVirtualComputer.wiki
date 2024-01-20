@@ -2,6 +2,7 @@
 <img src="https://pbs.twimg.com/media/E8LYQwSXEAII7to?format=jpg&name=small" width=50% height=50%></img>
 
 Anjin Virtual Computer enables you to run Operating Systems such as WindowsXP or Linux on your Quest Device. 
+
 Its main features are
 * Mixed Reality and Virtual Reality versions
 * Graphical support for desktops including experimental 3D acceleration
