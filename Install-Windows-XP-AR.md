@@ -8,11 +8,13 @@
 * Create an disk image to install to in the shell
 `qemu-img create -f raw winxp.img 10G`
 
-Use Qemu Desktop to boot qemu from the windowsxp install CD-ROM iso image:
+* Use Qemu Desktop to boot qemu from the windowsxp install CD-ROM iso image:
 Save this config as a script and run it-
 `qemu-system-x86_64 -localtime -cpu coreduo -m 512 -accel tcg -hda winxp.img -cdrom winxp_iso_name.iso -boot d -enable-kvm -device cirrus-vga,vgamem_mb=8 -net nic,model=rtl8139 -net user`
 
-This will create a disk image with WindowsXP installed, In the next steps you can transfer the files to your Quest Headset and boot them.
+* You can use the default answers to complete the install. This will create a disk image with WindowsXP installed, 
+
+In the next steps you will transfer the files to your Quest Headset and boot them.
 
 ## APK and support files install on Quest headset
 * You'll need to combine the split zip TestPassthroughx86. Use adb to install it. There is also a qemuwinxp.conf file. Please use it (its for booting on the Quest)
