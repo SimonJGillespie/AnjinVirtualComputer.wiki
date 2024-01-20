@@ -14,7 +14,7 @@ Its main features are
 ## Getting started
 
 
-To get started with installing select the OS you want to install
+To get started with installing. Select the OS you want to install
 
 [Raspbian  Virtual Reality (Easy, lots of hand holding)](https://github.com/SimonJGillespie/AnjinVirtualComputer/wiki/An-easy-install:-Raspbian-Linux)
 
