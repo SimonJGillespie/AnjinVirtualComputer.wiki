@@ -31,7 +31,9 @@ It has the following config:
 
 Run the app from inside the Quest :
 Library - Applications- set the first filter menu to Unknown sources 
-run PassthroughTestx86                                                                     
+run PassthroughTestx86                         
+
+The Windows XP logo should appear after a few seconds following the boot screen                                            
 
 Troubleshooting: It won't boot and crashes or has a blank screen. 
 * use adb logcat | grep qemu to see any errors. Best to look at the start when you first run the app.
