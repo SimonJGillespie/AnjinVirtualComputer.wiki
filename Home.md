@@ -16,7 +16,6 @@ To get started with installing select the OS you want to install
 
 
 ## I want to know what Anjin Virtual Computer does first
-https://github.com/SimonJGillespie/AnjinVirtualComputer/wiki/What-can-Anjin-Virtual-Computer-do
 You can see what Anjin Virtual Computer can do
 [here](https://github.com/SimonJGillespie/AnjinVirtualComputer/wiki/What-can-Anjin-Virtual-Computer-do)
 
