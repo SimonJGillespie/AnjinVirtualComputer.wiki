@@ -23,7 +23,7 @@ To get started with installing select the OS you want to install
 [Debian 10 Arm64 Linux Mixed Reality](https://github.com/SimonJGillespie/AnjinVirtualComputer/wiki/Install-Arm64-Linux-Mixed-Reality)
 
 
-## Get to know Anjin Virtual Computer does first
+## Get to know your Anjin Virtual Computer
 You can see what Anjin Virtual Computer can do
 [here](https://github.com/SimonJGillespie/AnjinVirtualComputer/wiki/What-can-Anjin-Virtual-Computer-do)
 
