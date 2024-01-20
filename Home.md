@@ -10,7 +10,7 @@ To get started with installing select the OS you want to install
 
 [Raspbian (Easy, lots of hand holding)](https://github.com/SimonJGillespie/AnjinVirtualComputer/wiki/An-easy-install:-Raspbian-Linux)
 
-[Windows XP)](https://github.com/SimonJGillespie/AnjinVirtualComputer/wiki/Install-Windows-XP-Mixed-Reality)
+[Windows XP](https://github.com/SimonJGillespie/AnjinVirtualComputer/wiki/Install-Windows-XP-Mixed-Reality)
 
 [Debian 10 Arm64 Linux](https://github.com/SimonJGillespie/AnjinVirtualComputer/wiki/Install-Arm64-Linux-Mixed-Reality)
 
