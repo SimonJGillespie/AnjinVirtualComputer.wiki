@@ -5,13 +5,16 @@ https://computernewb.com/wiki/QEMU/Guests/Windows_XP
 
 APK install
 * You'll need to combine the split zip TestPassthroughx86. Use adb to install it. There is also a qemuwinxp.conf file. Please use it (its for booting on the Quest)
-* You should transfer your disk image into the files folder of the apk
-* You will also need to transfer the rom files from the romsbins.zip into the Quest app folder.
+* You should transfer your disk image into the files folder of the apk (/sdcard/Android/data/com.AnjinGames.PassthroughTestx86/files/)
+* You will also need to transfer the rom files from the simonsroms.zip into files folder of the apk
 
 efi-e1000.rom  efi-rtl8139.rom  efi-virtio.rom 
 bios-256k.bin  kvmvapic.bin  vgabios-cirrus.bin  vgabios-stdvga.bin
 
-The rom files depend on the qemu display options/network drivers but thats what I have in my install.
+* Copy the qemuwinxp.conf file to the files folder of the apk.
+
+It has the following config:
+`qemu-system-x86_64 -localtime -cpu coreduo -m 512 -accel tcg -hda /sdcard/Android/data/com.AnjinGames.PassthroughTestx86/files/winxp.img -device cirrus-vga,vgamem_mb=8 -net nic,model=rtl8139 -net user`                                                                               
 
 Troubleshooting: It won't boot and crashes or has a blank screen. 
 * use adb logcat | grep qemu to see any errors. Best to look at the start when you first run the app.
