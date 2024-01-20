@@ -5,7 +5,6 @@
 * Viking GPS
 
 <img src="https://pbs.twimg.com/media/GDgjJ_XWgAAqwIe?format=jpg&name=small" width=50% height=50%></img>
-![Windows XP](https://pbs.twimg.com/media/GDgjJ_XWgAAqwIe?format=jpg&name=small)
 * Windows XP
 
 <img src="https://pbs.twimg.com/media/E87yyK8XsAUSZcV?format=jpg&name=small" width=50% height=50%></img>
@@ -23,9 +22,8 @@
 * Gnu C/C++ compilers
 * Python
 
-<img src="https://pbs.twimg.com/media/GDgjJ_XWgAAqwIe?format=jpg&name=small" width=50% height=50%></img>
+<img src="https://pbs.twimg.com/media/FJteuQAXsAM6rSt?format=jpg&name=small" width=50% height=50%></img>
 
-![Verilator](https://pbs.twimg.com/media/FJteuQAXsAM6rSt?format=jpg&name=small)
 * Verilator Verilog for FPGA simulation (which can run FemtoRV32 RiscV examples)
 
 Soon to be available release:
