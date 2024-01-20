@@ -9,7 +9,7 @@ Its main features are
 * Networking support
 * Virtual keyboard and mouse
 * Based on Qemu so VMs can be moved from Desktop Qemu to the Quest
-* AR Version has transparency control and multiple monitor modes- Standard, Desktop Curved and Cinema Curved.
+* AR Version has transparency control and multiple monitor modes- Standard, Desktop Curve and Cinema Curve.
 
 ## Getting started
 
