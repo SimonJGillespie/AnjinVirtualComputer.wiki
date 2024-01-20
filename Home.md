@@ -7,6 +7,7 @@ Its main features are
 * Mixed Reality and Virtual Reality versions
 * Graphical support for desktops including experimental 3D acceleration
 * Networking support
+* Virtual keyboard and mouse
 * Based on Qemu so VMs can be moved from Desktop Qemu to the Quest
 * AR Version has transparency control and multiple monitor modes- Standard, Desktop Curved and Cinema Curved.
 
