@@ -1,5 +1,5 @@
 Tested based on Raspbian Stretch
-![Linux Desktop](https://pbs.twimg.com/media/E8LYQwSXEAII7to?format=jpg&name=small)
+![Linux Desktop](https://pbs.twimg.com/media/E8LYQwSXEAII7to?format=jpg&name=320x320)
 
 
 * Xwindows Desktop
