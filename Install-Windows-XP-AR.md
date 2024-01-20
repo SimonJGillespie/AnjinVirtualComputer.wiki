@@ -1,11 +1,15 @@
 
 ## Creating a bootable image of WindowsXP
-Install a desktop version of qemu (2.11/2.12) and go through the process of installing windowsxp to a qemu raw disk image file- img. Archive.org is a good place to look for some windowsxp install CD-ROM iso files.
 
-Create an disk image to install to in the shell
-qemu-img create -f raw winxp.img 10G
+* Install a desktop version of qemu (version 2.11/2.12 ideally) 
 
-Use Qemu Desktop to boot qemu from the windowsxp install CD-ROM iso image using this configuration file as a script and run it-
+* Get a windowxp install CDROM iso file. (Archive.org is a good place to look for some windowsxp install CD-ROM iso files)
+
+* Create an disk image to install to in the shell
+`qemu-img create -f raw winxp.img 10G`
+
+Use Qemu Desktop to boot qemu from the windowsxp install CD-ROM iso image:
+Save this config as a script and run it-
 `qemu-system-x86_64 -localtime -cpu coreduo -m 512 -accel tcg -hda winxp.img -cdrom winxp_iso_name.iso -boot d -enable-kvm -device cirrus-vga,vgamem_mb=8 -net nic,model=rtl8139 -net user`
 
 This will create a disk image with WindowsXP installed, In the next steps you can transfer the files to your Quest Headset and boot them.
