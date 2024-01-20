@@ -16,7 +16,7 @@ Its main features are
 
 To get started with installing select the OS you want to install
 
-[Raspbian (Easy, lots of hand holding)](https://github.com/SimonJGillespie/AnjinVirtualComputer/wiki/An-easy-install:-Raspbian-Linux)
+[Raspbian (Easy, lots of hand holding Virtual Reality)](https://github.com/SimonJGillespie/AnjinVirtualComputer/wiki/An-easy-install:-Raspbian-Linux)
 
 [Windows XP Mixed Reality](https://github.com/SimonJGillespie/AnjinVirtualComputer/wiki/Install-Windows-XP-Mixed-Reality)
 
