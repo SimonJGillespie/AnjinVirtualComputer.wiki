@@ -1,1 +1,1 @@
-[Moved](https://github.com/SimonJGillespie/AnjinVirtualComputer/wiki)
+[Moved](https://github.com/SimonJGillespie/AnjinVirtualComputer/wiki/Install-Arm64-Linux-Mixed-Reality)
