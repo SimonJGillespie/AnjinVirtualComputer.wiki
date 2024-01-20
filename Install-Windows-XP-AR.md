@@ -1,9 +1,16 @@
 
-Creating a bootable image of WindowsXP
+## Creating a bootable image of WindowsXP
 * I suggest you install a desktop version of qemu and go through the process of installing windowsxp to a qemu raw disk image file- img. Archive.org is a good place to look for some windowsxp files.
-https://computernewb.com/wiki/QEMU/Guests/Windows_XP
 
-APK install
+Create an disk image to install to
+qemu-img create -f raw winxp.img 10G
+
+Use this config file with 2.11/2.12 version of Qemu Desktop to boot qemu from the windowsxp CD-ROM install iso image.
+qemu-system-x86_64 -localtime -cpu coreduo -m 512 -accel tcg -hda winxp.img -cdrom winxp_iso_name.iso -boot d -enable-kvm -device cirrus-vga,vgamem_mb=8 -net nic,model=rtl8139 -net user
+
+This will create a disk image with WindowsXP installed, In the next steps you can transfer the files to your Quest Headset and boot them.
+
+## APK and support files install on Quest headset
 * You'll need to combine the split zip TestPassthroughx86. Use adb to install it. There is also a qemuwinxp.conf file. Please use it (its for booting on the Quest)
 * You should transfer your disk image into the files folder of the apk (/sdcard/Android/data/com.AnjinGames.PassthroughTestx86/files/)
 * You will also need to transfer the rom files from the simonsroms.zip into files folder of the apk
