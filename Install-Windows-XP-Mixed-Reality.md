@@ -5,7 +5,7 @@
 
 * Get a windowxp install CDROM iso file. (Archive.org is a good place to look for some windowsxp install CD-ROM iso files)
 
-* Create an disk image to install to in the shell
+* Create an disk image (using the shell)
 `qemu-img create -f raw winxp.img 10G`
 
 * Use Qemu Desktop to boot qemu from the windowsxp install CD-ROM iso image:
