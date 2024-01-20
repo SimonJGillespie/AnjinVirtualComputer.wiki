@@ -8,6 +8,7 @@
 
 To get started with installing select the OS you want to install
 
+[Raspbian (Easy, lots of hand holding)](https://github.com/SimonJGillespie/AnjinVirtualComputer/wiki/An-easy-install:-Raspbian-Linux)
 Raspbian (Easy, lots of hand holding)
 
 Windows XP
