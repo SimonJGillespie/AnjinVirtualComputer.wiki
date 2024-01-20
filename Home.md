@@ -7,7 +7,7 @@ Screenshot running Debian with a lightweight desktop
 18 Aug 2021
 
 ## Installation
-As this is an experimental release you will need to put your Quest into developer mode. See Quest website for how to do this.
+Put your Quest into developer mode. See Quest website for how to do this.
 
 Checkout or download the files from github
 
