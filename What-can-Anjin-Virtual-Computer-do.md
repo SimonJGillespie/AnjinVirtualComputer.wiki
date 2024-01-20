@@ -1,6 +1,4 @@
 <img src="https://pbs.twimg.com/media/E8LYQwSXEAII7to?format=jpg&name=small" width=50% height=50%></img>
-<img src="https://pbs.twimg.com/media/GDgjJ_XWgAAqwIe?format=jpg&name=small" width=50% height=50%></img>
-
 
 * Xwindows Desktop
 * Netsurf browser
