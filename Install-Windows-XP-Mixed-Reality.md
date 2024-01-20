@@ -17,7 +17,8 @@ Save this config as a script and run it-
 In the next steps you will transfer the files to your Quest Headset and boot them.
 
 ## APK and support files install on Quest headset
-* You'll need to combine the split zip TestPassthroughx86. Use adb to install it. There is also a qemuwinxp.conf file. Please use it (its for booting on the Quest)
+Look in the Code Repository for the files needed for these steps-
+* You'll need to combine the split zip TestPassthroughx86. Use adb to install it. 
 * You should transfer your disk image into the files folder of the apk (/sdcard/Android/data/com.AnjinGames.PassthroughTestx86/files/)
 * You will also need to transfer the rom files from the simonsroms.zip into files folder of the apk
 
