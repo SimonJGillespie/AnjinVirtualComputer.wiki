@@ -1,12 +1,12 @@
 Tested based on Raspbian Stretch
-![Linux Desktop](https://pbs.twimg.com/media/E8LYQwSXEAII7to?format=jpg&name=smaller)
+![Linux Desktop](https://pbs.twimg.com/media/E8LYQwSXEAII7to?format=jpg&name=small)
 
 
 * Xwindows Desktop
 * Netsurf browser
 * Viking GPS
 
-![Windows XP](https://pbs.twimg.com/media/GDgjJ_XWgAAqwIe?format=jpg&name=medium)
+![Windows XP](https://pbs.twimg.com/media/GDgjJ_XWgAAqwIe?format=jpg&name=small)
 * Windows XP
 
 ![IBM360/370](https://pbs.twimg.com/media/E87yyK8XsAUSZcV?format=jpg&name=small)
