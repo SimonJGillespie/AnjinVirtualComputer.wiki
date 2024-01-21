@@ -1,0 +1,1 @@
+[Moved to here](https://github.com/SimonJGillespie/AnjinVirtualComputer/wiki/Install-Windows-XP-Mixed-Reality)
