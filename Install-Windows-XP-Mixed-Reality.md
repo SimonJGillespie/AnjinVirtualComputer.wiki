@@ -1,3 +1,4 @@
+You will need to have developer access turned on in the headset and be able to use ADB.
 
 ## Creating a bootable image of WindowsXP
 
