@@ -4,6 +4,8 @@
 
 * Download a Debian 10.4 install CDROM iso file from the Debian website (A netiso install is easiest)
 
+* create a flash image `qemu-img create -f raw flash/flash.img 64M`
+
 * Create an disk image (using the shell)
 `qemu-img create -f raw deb10small.img 10G`
 
