@@ -18,6 +18,7 @@ Save this config as a script and run it-
 In the next steps you will transfer the files to your Quest Headset and boot them.
 
 ## APK and support files install on Quest headset
+* You will need to have developer access turned on in the headset and be able to use ADB. See Meta Quest website for details.
 Look in the Code Repository for the files needed for these steps-
 * You'll need to combine the split zip files- Testpass.zip and Testpass.z01. Unzip the combined file to get the apk and use adb to install the APK.
 * Transfer your disk image into the files folder of the apk (/sdcard/Android/data/com.AnjinGames.PassthroughTest/files/)
