@@ -1,5 +1,3 @@
-You will need to have developer access turned on in the headset and be able to use ADB.
-
 ## Creating a bootable image of Debian 10.4 with virtio drivers
 
 * Install a desktop version of qemu using a package manager in Linux or go to the [Qemu install page](https://www.qemu.org/download/#source)
