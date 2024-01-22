@@ -1,4 +1,3 @@
-You will need to have developer access turned on in the headset and be able to use ADB.
 
 ## Creating a bootable image of WindowsXP
 
@@ -18,6 +17,7 @@ Save this config as a script and run it-
 In the next steps you will transfer the files to your Quest Headset and boot them.
 
 ## APK and support files install on Quest headset
+* You will need to have developer access turned on in the headset and be able to use ADB. See Meta Quest website for details.
 Look in the Code Repository for the files needed for these steps-
 * Download TestPassthroughx86.apk from the [Releases page](https://github.com/SimonJGillespie/AnjinVirtualComputer/releases). Use adb to install it. 
 * You should transfer your disk image into the files folder of the apk (/sdcard/Android/data/com.AnjinGames.PassthroughTestx86/files/)
