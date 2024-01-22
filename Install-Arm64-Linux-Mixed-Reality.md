@@ -7,6 +7,8 @@
 * Create an disk image (using the shell)
 `qemu-img create -f raw deb10small.img 10G`
 
+* Download the efi rom image from here http://releases.linaro.org/components/kernel/uefi-linaro/16.02/release/qemu64/
+
 * Use Qemu Desktop to boot qemu from the debian10 install CD-ROM iso image:
 Save this config as a script and run it-
 `qemu-system-aarch64 -cpu cortex-a53 -M virt -m 1024    -drive if=pflash,format=raw,file=QEMU_EFI.img -drive if=pflash,file=flash.img -drive if=virtio,file=debian10.img -drive if=virtio,format=raw,file=deb10_4net.iso`
