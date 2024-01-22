@@ -9,7 +9,7 @@
 
 * Use Qemu Desktop to boot qemu from the debian10 install CD-ROM iso image:
 Save this config as a script and run it-
-`qemu-system-aarch64 -cpu cortex-a53 -M virt -m 720 -drive file=/big/qemu/[Your CD-ROM filename].iso,index=2,media=cdrom -drive if=virtio,file=/sdcard/Android/data/com.AnjinGames.PassthroughTest/files/deb10small.img -kernel /sdcard/Android/data/com.AnjinGames.PassthroughTest/files/vmlinuz104 -initrd /sdcard/Android/data/com.AnjinGames.PassthroughTest/files/initrd104.gz -netdev user,id=eth0 -device virtio-net-device,netdev=eth0 -device nec-usb-xhci -device usb-kbd -device usb-tablet -usb -device virtio-gpu-pci -show-cursor `
+`qemu-system-aarch64 -cpu cortex-a53 -M virt -m 4096    -drive if=pflash,format=raw,file=QEMU_EFI.img -drive if=pflash,file=flash1.img -drive if=virtio,file=debian10.img -drive if=virtio,format=raw,file=deb10_4net.iso`
 
 * You can use the default answers to complete the install. This will create a disk image with WindowsXP installed, 
 
