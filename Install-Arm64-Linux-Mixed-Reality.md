@@ -9,7 +9,7 @@
 
 * Use Qemu Desktop to boot qemu from the debian10 install CD-ROM iso image:
 Save this config as a script and run it-
-`qemu-system-aarch64 -cpu cortex-a53 -M virt -m 1024    -drive if=pflash,format=raw,file=QEMU_EFI.img -drive if=pflash,file=flash1.img -drive if=virtio,file=debian10.img -drive if=virtio,format=raw,file=deb10_4net.iso`
+`qemu-system-aarch64 -cpu cortex-a53 -M virt -m 1024    -drive if=pflash,format=raw,file=QEMU_EFI.img -drive if=pflash,file=flash.img -drive if=virtio,file=debian10.img -drive if=virtio,format=raw,file=deb10_4net.iso`
 
 * You can use the default answers to complete the install. This will create a disk image with WindowsXP installed, 
 
