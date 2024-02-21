@@ -7,3 +7,6 @@ Heroes of Might and Magic III
 
 Starcraft
 [Starcraft](https://twitter.com/JayHadHope/status/1760196459578679343)
+
+
+Klik N Play and Red Alert work too! (with the THIPX32 dll fix from C&C gold)
