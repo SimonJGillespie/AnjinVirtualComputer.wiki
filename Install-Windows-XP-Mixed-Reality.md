@@ -1,3 +1,4 @@
+Tested on Quest 1,3 and Quest Pro 
 
 ## Creating a bootable image of WindowsXP
 
