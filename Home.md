@@ -1,3 +1,5 @@
+XRLinux will be closing down soon due to a Troll attack on Twitter that occurred on 21/2/2024. After no community support was offered to support this project (a developer was found but no testers volunteered) it was decided that it was best to take the project internal. It was clear that without community support from Quest owners or journalists/XR organisations the project would forever be at the mercy of trolls.
+
 # Welcome to Anjin Virtual Computer
 <img src="https://pbs.twimg.com/media/E8LYQwSXEAII7to?format=jpg&name=small" width=50% height=50%></img>
 
