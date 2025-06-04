@@ -13,3 +13,5 @@ All paths must be full path ie /sdcard/Android/data/com.AnjinGames.PassthroughTe
 
 For support go mastodon: @simongillespie@mastodon.gamedev.place or X: anjin_games
 
+touchscreen support: left hand touch is RMB press, right hand touch is LMB. Left and Right pinching also does the same. Pointer moves by hovering hand over the screen. For finer control hover and use the pinch interface
+
