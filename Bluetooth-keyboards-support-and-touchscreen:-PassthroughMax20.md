@@ -15,3 +15,4 @@ For support go mastodon: @simongillespie@mastodon.gamedev.place or X: anjin_game
 
 touchscreen support: left hand touch is RMB press, right hand touch is LMB. Left and Right pinching also does the same. Pointer moves by hovering hand over the screen. For finer control hover and use the pinch interface
 
+If you get into a situation where windowsxp is crashing when changing resolution after starting up in a 16bit screen. Delete the cirrus driver and let it reinstall again.
