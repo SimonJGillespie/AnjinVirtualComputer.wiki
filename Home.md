@@ -1,7 +1,6 @@
 New Bluetooth keyboard support: Samsers Foldable Bluetooth is recommended by JohnD.
 
 # Welcome to Anjin Virtual Computer
-<img src="https://pbs.twimg.com/media/E8LYQwSXEAII7to?format=jpg&name=small" width=50% height=50%></img>
 ![Quake2 on Anjin Virtual Computer](https://pbs.twimg.com/media/Gv5xGTEW8AAoLkU?format=jpg&name=4096x4096)
 Anjin Virtual Computer enables you to run Operating Systems such as WindowsXP or Linux on your Quest. 
 
