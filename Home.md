@@ -1,6 +1,6 @@
-New Bluetooth keyboard support: Samsers Foldable Bluetooth is recommended by JohnD.
+New ! Bluetooth keyboard support: Samsers Foldable Bluetooth is recommended by JohnD.
 
-Bring your games to Virtual Godot Engine on Anjin Virtual Computer- Download the goldfish plugins and use URT.
+New ! Bring your games to Virtual Godot Engine on Anjin Virtual Computer- Download the goldfish plugins and use URT.
 
 # Welcome to Anjin Virtual Computer: Run Linux or WindowsXP on Quest3
 ![Quake2 on Quest3](https://pbs.twimg.com/media/Gv6A3LgXYAEdan7?format=jpg&name=4096x4096)
