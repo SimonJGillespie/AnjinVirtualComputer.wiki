@@ -1,6 +1,8 @@
 Latest video, booting Linux ARM64 and Quake2
 [Youtube Video](https://www.youtube.com/results?search_query=anjin+virtual+computer)
 
+9 Oct 2025 : x86_64 plugin GPU acceleration working for the first time.
+
 New ! Bluetooth keyboard support: Samsers Foldable Bluetooth is recommended by JohnD.
 
 New ! Bring your games to Virtual Godot Engine on Anjin Virtual Computer- Download the goldfish plugins and use URT.
