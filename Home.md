@@ -5,6 +5,8 @@ Latest video, booting Linux ARM64 and Quake2
 
 8 Oct 2025 : Fullscreen capability for Godot Games
 
+7 Oct 2025 : Bluetooth Gamepad support for playstation controllers
+
 New ! Bluetooth keyboard support: Samsers Foldable Bluetooth is recommended by JohnD.
 
 New ! Bring your games to Virtual Godot Engine on Anjin Virtual Computer- Download the goldfish plugins and use URT.
