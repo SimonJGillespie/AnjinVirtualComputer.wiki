@@ -1,11 +1,16 @@
-Latest video, booting Linux ARM64 and Quake2
-[Youtube Video](https://www.youtube.com/results?search_query=anjin+virtual+computer)
+21 Oct 2025 : VR games run accelerated for the first time using Unity3D
+https://studio.youtube.com/video/ZePr8Q8ZUeo/edit
+
+20 Oct 2025 : Unity3D games run accelerated for the first time
 
 9 Oct 2025 : x86_64 plugin GPU acceleration working for the first time.
 
 8 Oct 2025 : Fullscreen capability for Godot Games
 
 7 Oct 2025 : Bluetooth Gamepad support for playstation controllers
+
+Quake2 running on AVC
+[Youtube Video](https://www.youtube.com/results?search_query=anjin+virtual+computer)
 
 New ! Bluetooth keyboard support: Samsers Foldable Bluetooth is recommended by JohnD.
 
