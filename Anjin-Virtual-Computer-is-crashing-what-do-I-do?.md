@@ -8,7 +8,7 @@ this will pull out the qemu messages and give you an idea if your disk image is 
 
 Your disk images/roms need to go in the apps home folder which will be located in
 
-** /sdcard/Android/data/com.AnjinGames.Passthrough720/files **
+** \/sdcard/Android/data/com.AnjinGames.Passthrough720/files **
 
 (Passthrough720 may need to be changed to the version of AVC your are running, check the installed apk location)
 
