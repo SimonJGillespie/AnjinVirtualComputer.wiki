@@ -26,4 +26,4 @@ The easiest way to create and test a qemu system is to use a PC/Mac to create th
 
 if you still have problems with the disk paths add the full path from the root of the file system ie /sdcard/Android/data...etc
 
-If you need more help contact @anjin_games on X.
+If you need more help contact anjin3413 on Discord or @anjin_games on X.
