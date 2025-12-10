@@ -1,4 +1,4 @@
-Anjin Virtual Computer is a very lean system which will halt when the qemu conf file isn't setup properly.
+### Install Process
 
 The current version of the system uses the apk files in the releases section. Choose the right one for your headset
 
@@ -17,6 +17,8 @@ the ParamConfigObject.txt should contain your qemu config file name ie qemuvirts
 ### Getting the Error messages
 
 **adb logcat | grep libqemu**
+
+Anjin Virtual Computer is a very lean system which will halt when the qemu conf file isn't setup properly.
 
 this will pull out the qemu messages and give you an idea if your disk image is being found or you have some missing roms.
 
