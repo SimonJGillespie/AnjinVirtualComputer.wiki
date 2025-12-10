@@ -8,7 +8,9 @@ this will pull out the qemu messages and give you an idea if your disk image is 
 
 You disk images/roms need to go in the apps home folder which will be located in
 
-/sdcard/Android/data/com.AnjinGames.Passthrough720/files
+/sdcard/Android/data/com.AnjinGames.Passthrough720/files 
+
+(Passthrough720 may need to be changed to the version of AVC your are running, check the installed apk location)
 
 The easiest way to create and test a qemu system is to use a PC/Mac to create the system using a standard version of Qemu then transfer the disk image and roms to the emulator.
 
