@@ -2,7 +2,7 @@ Anjin Virtual Computer is a very lean system which will halt when the qemu conf 
 
 Your first step to finding the problem is to use 
 
-**add logcat | grep libqemu**
+**adb logcat | grep libqemu**
 
 this will pull out the qemu messages and give you an idea if your disk image is being found or you have some missing roms.
 
