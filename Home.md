@@ -1,4 +1,4 @@
-29 Jan 2026: Work begins on gen2 AI projects- tflite and Mediapipe evaluation.
+29 Jan 2026: Work begins on gen2 AI projects- tflite and Mediapipe evaluation. Experiment with zero copy imaging from in-world sources.
 
 25 Jan 2026: Debian 12 Bookworm tested successfully for AVC (align with ROS2 and possible Ubuntu use)
 
