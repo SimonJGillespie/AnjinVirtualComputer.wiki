@@ -1,3 +1,9 @@
+29 Jan 2026: Work begins on gen2 AI projects- tflite and Mediapipe evaluation.
+
+25 Jan 2026: Debian 12 Bookworm tested successfully for AVC (align with ROS2 and possible Ubuntu use)
+
+Dec 2025: Galaxy XR headset version of Anjin Virtual Computer released
+
 21 Oct 2025 : VR games run accelerated for the first time using Unity3D
 https://studio.youtube.com/video/ZePr8Q8ZUeo/edit
 
