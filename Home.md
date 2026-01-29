@@ -5,7 +5,7 @@
 Dec 2025: Galaxy XR headset version of Anjin Virtual Computer released
 
 23 Oct 2025 : World first- XR stereoscopic rendering in Unity app providing the first phase of XR in XR capabilities.
-[XR in XR](https://youtube.com/shorts/HujE6NkwKB4)
+[XR in XR video (Youtube)](https://youtube.com/shorts/HujE6NkwKB4)
 
 21 Oct 2025 : VR games run accelerated for the first time using Unity3D
 https://studio.youtube.com/video/ZePr8Q8ZUeo/edit
