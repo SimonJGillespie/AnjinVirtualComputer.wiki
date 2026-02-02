@@ -1,3 +1,5 @@
+2 Feb 2026: AI: tensorflow lite object recognition demo (label_image) runs in x86_64 mode with GPU acceleration (its been running for some time on Arm64)- use the -cpu with an option that supports avx2 like -cpu max.
+
 29 Jan 2026: Work begins on gen2 AI projects- tflite and Mediapipe evaluation. Experiment with zero copy imaging from in-world sources.
 
 25 Jan 2026: Debian 12 Bookworm tested successfully for AVC (align with ROS2 and possible Ubuntu use)
