@@ -1,3 +1,5 @@
+7 Feb 2026: AI: Mediapipe Facemesh and Pose tracking tested and working as gpu accelerated apps.
+
 6 Feb 2026: AI: Mediapipe hand tracking gpu demo processes a video correctly for the first time on a Quest3 under Linux in Anjin Virtual Computer. (Mediapipe v0.10.14) built using bazel and GPU option.
 
 2 Feb 2026: AI: tensorflow lite object recognition demo (label_image) runs in x86_64 mode with GPU acceleration (its been running for some time on Arm64)- use the -cpu with an option that supports avx2 like -cpu max.
