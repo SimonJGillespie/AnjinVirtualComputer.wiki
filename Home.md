@@ -1,3 +1,5 @@
+13 Feb 2026: AI: Mediapipe Object Detection runs for the first time with a Unity (Game Engine) sourced image
+
 7 Feb 2026: AI: Mediapipe Facemesh and Pose tracking tested and working as gpu accelerated apps.
 
 6 Feb 2026: AI: Mediapipe hand tracking gpu demo processes a video correctly for the first time on a Quest3 under Linux in Anjin Virtual Computer. (Mediapipe v0.10.14) built using bazel and GPU option.
