@@ -1,3 +1,5 @@
+15 Feb 2026: AI: Mediapipe realtime object detection works, input from a Unity camera and output to a Unity texture in-world.
+
 13 Feb 2026: AI: Mediapipe Object Detection runs for the first time with a Unity (Game Engine) sourced image
 
 7 Feb 2026: AI: Mediapipe Facemesh and Pose tracking tested and working as gpu accelerated apps.
