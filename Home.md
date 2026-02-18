@@ -1,3 +1,5 @@
+18 Feb 2026: AI: Quest real-world passthrough camera works allowing Pose tracking, Hand tracking, Object detection and FaceMesh with real life things. And of course you are running it all under Linux with GPU acceleration.
+
 15 Feb 2026: AI: Mediapipe realtime object detection works, input from a Unity camera and output to a Unity texture in-world.
 
 13 Feb 2026: AI: Mediapipe Object Detection runs for the first time with a Unity (Game Engine) sourced image
