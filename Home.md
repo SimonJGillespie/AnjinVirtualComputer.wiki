@@ -1,4 +1,4 @@
-20 Feb 2026: AI: OpenClaw runs for the first time in XR on the Quest3
+20 Feb 2026: AI: OpenClaw runs for the first time in XR on the Quest3. QuestClaw has hatched
 
 18 Feb 2026: AI: Quest real-world passthrough camera works allowing Pose tracking, Hand tracking, Object detection and FaceMesh with real life things. And of course you are running it all under Linux with GPU acceleration.
 
