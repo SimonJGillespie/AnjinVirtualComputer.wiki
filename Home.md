@@ -1,3 +1,5 @@
+12 Mar 2026: Nanobot AI framework with tool calling used to build first vibe coded program in-world
+
 24 Feb 2026: New release: New release dropped for Quest3 with passthrough camera and Bonzini bug fix for x86_64 ssl errors
 
 20 Feb 2026: AI: OpenClaw runs for the first time in XR on the Quest3. QuestClaw has hatched
