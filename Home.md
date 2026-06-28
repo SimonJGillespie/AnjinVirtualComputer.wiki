@@ -1,5 +1,6 @@
 28 Jun 2026: Arch Linux 2026 Qemu Image tested and working
-[Arch 2026 Qemu image (basic)](https://ftp.jaist.ac.jp/pub/Linux/ArchLinux/images/latest/)
+[Arch 2026 Qemu image](https://ftp.jaist.ac.jp/pub/Linux/ArchLinux/images/latest/)
+
 30 Mar 2026: Blender runs accelerated with the GPU for the first time.
 
 12 Mar 2026: AI: Nanobot framework support added with tool calling used to build first vibe coded program in-world
