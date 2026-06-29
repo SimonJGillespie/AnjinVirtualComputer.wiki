@@ -1,3 +1,5 @@
+29 Jun 2026: Ubuntu 22.04 + ROS2 install tested and working
+
 28 Jun 2026: Arch Linux 2026 Qemu Image tested and working
 [Arch 2026 Qemu image](https://ftp.jaist.ac.jp/pub/Linux/ArchLinux/images/latest/)
 
