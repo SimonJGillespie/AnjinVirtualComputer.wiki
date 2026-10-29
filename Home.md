@@ -1,3 +1,5 @@
+29 Oct 2026: Anjin Virtual Computer uses should know this but just in case- if you're not using gpu acceleration  you can use a snapshot with a qcow2 disk to instantly boot up from the snapshot. To save enable telnet and savevm vm in the monitor use -loadvm vm. We will automate this soon.
+
 29 Jun 2026: Ubuntu 22.04 + ROS2 install tested and working
 
 28 Jun 2026: Arch Linux 2026 Qemu Image tested and working
