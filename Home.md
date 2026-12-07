@@ -1,4 +1,4 @@
-7 Dec 2026: Voice controlled Agent + Holodeck Support worked for the first time with support for all major AI models and local models. Look for a release here in a week or 2 for GXR and Quest3. A VisionPro release will be on the Tinyemu based projects. Full source code for GXR and Quest3 projects will finally be released.
+6 Dec 2026: Voice controlled Agent + Holodeck Support worked for the first time with support for all major AI models and local models. Look for a release here in a week or 2 for GXR and Quest3. A VisionPro release will be on the Tinyemu based projects. Full source code for GXR and Quest3 projects will finally be released.
 
 2 Nov 2026: Uboot modified to work with Tiny Emulator on VisionOS. Debian Kernel boots for the first time. This will allow a greater Linux distro selection. Debian 13 boots and works great (including Desktop)
 
