@@ -1,3 +1,5 @@
+7 Dec 2026: Voice controlled Agent + Holodeck Support worked for the first time with support for all major AI models and local models. Look for a release here in a week or 2 for GXR and Quest3. A VisionPro release will be on the Tinyemu based projects.
+
 2 Nov 2026: Uboot modified to work with Tiny Emulator on VisionOS. Debian Kernel boots for the first time. This will allow a greater Linux distro selection.
 
 29 Oct 2026: Anjin Virtual Computer uses should know this but just in case- if you're not using gpu acceleration  you can use a snapshot with a qcow2 disk to instantly boot up from the snapshot. To save enable telnet and savevm vm in the monitor use -loadvm vm. We will automate this soon.
