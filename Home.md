@@ -1,3 +1,5 @@
+16 Dec 2026: WorldLabs Atlas labs Texture and Vertex Color Splat2Mesh modes tested and working. Recommended 1.5m to 300k targetFaces
+
 7 Dec 2026: Galaxy XR headset tested with working Agentic + VR Holodeck support. First 4K headset!!
 
 6 Dec 2026: Voice controlled Agent + Holodeck Support worked for the first time with support for all major AI models and local models on a Quest3. Look for a release here in a week or 2 for GXR and Quest3. A VisionPro release will be on the Tinyemu based projects. Full source code for GXR and Quest3 projects will finally be released.
