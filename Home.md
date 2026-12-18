@@ -1,4 +1,4 @@
-16 Dec 2026: WorldLabs Atlas labs Texture and Vertex Color Splat2Mesh modes tested and working. Recommended 1.5m to 300k targetFaces
+16 Dec 2026: World Labs: Atlas API Texture and Vertex Color Splat2Mesh modes tested and working using Astra 6.3 and Neon to configure and run API using tool calling. Recommended 1.5m to 300k targetFaces
 
 7 Dec 2026: Galaxy XR headset tested with working Agentic + VR Holodeck support. First 4K headset!!
 
